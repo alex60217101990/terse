@@ -4,7 +4,7 @@ go 1.27.2
 
 require (
 	github.com/alex60217101990/qdf v0.1.3
-	github.com/buger/jsonparser v1.6.1
+	github.com/buger/jsonparser v1.7.0
 	github.com/pkoukk/tiktoken-go v0.1.8
 	github.com/spf13/cobra v1.10.2
 )
